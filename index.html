@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeBreaker Docs</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <div class="app-container">
+        <header class="navbar">
+            <div class="logo">
+                <i data-lucide="terminal"></i>
+                <span>CodeBreaker <b>Docs</b></span>
+            </div>
+            <div class="actions">
+                <button onclick="downloadFile()" class="btn-primary">
+                    <i data-lucide="download"></i> Сохранить .html
+                </button>
+            </div>
+        </header>
+
+        <main class="editor-wrapper">
+            <section class="panel editor-panel">
+                <div class="panel-header">
+                    <i data-lucide="code-2"></i> Редактор кода
+                </div>
+                <textarea id="html-input" placeholder="Начните писать HTML здесь..." oninput="updatePreview()"><!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { font-family: sans-serif; text-align: center; padding-top: 50px; }
+    h1 { color: #2563eb; }
+  </style>
+</head>
+<body>
+  <h1>Привет из CodeBreaker!</h1>
+  <p>Отредактируй этот код, чтобы увидеть изменения.</p>
+</body>
+</html></textarea>
+            </section>
+
+            <section class="panel preview-panel">
+                <div class="panel-header">
+                    <i data-lucide="eye"></i> Предпросмотр
+                </div>
+                <iframe id="preview-window"></iframe>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
